@@ -1,3 +1,4 @@
+gradio
 streamlit
 tensorflow-cpu==2.19.0
 numpy<2.2
