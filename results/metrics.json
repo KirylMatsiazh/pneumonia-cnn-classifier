@@ -1,0 +1,20 @@
+{
+    "accuracy": 0.44642857142857145,
+    "precision": 0.44642857142857145,
+    "recall": 1.0,
+    "specificity": 0.0,
+    "f1_score": 0.6172839506172839,
+    "true_positive": 25,
+    "true_negative": 0,
+    "false_positive": 31,
+    "false_negative": 0,
+    "training_time_seconds": 23.956375221000144,
+    "model_size_mb": 49.147064208984375,
+    "inference_time_ms": 37.98596932999999,
+    "hardware": "/physical_device:GPU:0",
+    "input_dimensions": "128x128x1",
+    "dataset_size": 400,
+    "training_images": 286,
+    "validation_images": 58,
+    "testing_images": 56
+}

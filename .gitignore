@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.token
+kaggle.json
+chest-xray-pneumonia.zip
+data/raw/
+data/images/
